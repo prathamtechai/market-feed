@@ -1,1049 +1,4 @@
 {
- "2026-11-11": {
-  "Client": {
-   "futIdxLong": 172162,
-   "futIdxShort": 105154,
-   "callLong": 3045743,
-   "callShort": 2706602,
-   "putLong": 2722311,
-   "putShort": 3140961
-  },
-  "DII": {
-   "futIdxLong": 54376,
-   "futIdxShort": 27224,
-   "callLong": 2610,
-   "callShort": 1550,
-   "putLong": 107042,
-   "putShort": 1200
-  },
-  "FII": {
-   "futIdxLong": 57226,
-   "futIdxShort": 127639,
-   "callLong": 722656,
-   "callShort": 958257,
-   "putLong": 1094827,
-   "putShort": 647495
-  },
-  "Pro": {
-   "futIdxLong": 26450,
-   "futIdxShort": 50197,
-   "callLong": 1052450,
-   "callShort": 1157051,
-   "putLong": 954754,
-   "putShort": 1089278
-  },
-  "Nifty": {
-   "open": 25337.8,
-   "high": 25424.35,
-   "low": 25095.35,
-   "close": 25255.05
-  },
-  "VIX": {
-   "close": 17.56
-  },
-  "BankNifty": {
-   "open": 60524.7,
-   "high": 61394.3,
-   "low": 60376.1,
-   "close": 60792.4
-  },
-  "Sensex": {
-   "open": 82248.68,
-   "high": 82520.4,
-   "low": 81417.39,
-   "close": 81879.4
-  },
-  "FIIIdx": {
-   "BankNifty": {
-    "fut": {
-     "buy": 11323,
-     "buyCr": 2067.31,
-     "sell": 12397,
-     "sellCr": 2264.82,
-     "oi": 48774,
-     "oiCr": 8875.45
-    },
-    "opt": {
-     "buy": 693472,
-     "buyCr": 127131.02,
-     "sell": 695474,
-     "sellCr": 127498.26,
-     "oi": 651326,
-     "oiCr": 118787.01
-    }
-   },
-   "Nifty": {
-    "fut": {
-     "buy": 33755,
-     "buyCr": 5566.74,
-     "sell": 13232,
-     "sellCr": 2183.3,
-     "oi": 112577,
-     "oiCr": 18461.96
-    },
-    "opt": {
-     "buy": 4712390,
-     "buyCr": 776727.84,
-     "sell": 4775503,
-     "sellCr": 786595.08,
-     "oi": 2693654,
-     "oiCr": 442184.34
-    }
-   }
-  },
-  "Movers": {
-   "Nifty": {
-    "up": [
-     [
-      "M&M",
-      5.3,
-      3465.0
-     ],
-     [
-      "INDIGO",
-      4.33,
-      5665.0
-     ],
-     [
-      "TRENT",
-      3.32,
-      3222.7
-     ],
-     [
-      "TATASTEEL",
-      2.4,
-      189.28
-     ],
-     [
-      "BSE",
-      2.34,
-      3906.0
-     ]
-    ],
-    "down": [
-     [
-      "ADANIPORTS",
-      -1.84,
-      1907.0
-     ],
-     [
-      "ICICIBANK",
-      -1.1,
-      1571.6
-     ],
-     [
-      "TECHM",
-      -0.91,
-      1788.5
-     ],
-     [
-      "HCLTECH",
-      -0.85,
-      1395.0
-     ],
-     [
-      "NESTLEIND",
-      -0.76,
-      1288.0
-     ]
-    ],
-    "all": [
-     [
-      "ICICIBANK",
-      -1.1,
-      1571.6,
-      4638.8,
-      "Financial Services",
-      70.14
-     ],
-     [
-      "HDFCBANK",
-      1.06,
-      806.6,
-      4574.26,
-      "Financial Services",
-      65.5
-     ],
-     [
-      "SBIN",
-      1.84,
-      1061.2,
-      2648.64,
-      "Financial Services",
-      56.88
-     ],
-     [
-      "RELIANCE",
-      0.83,
-      1335.4,
-      2347.97,
-      "Oil Gas & Consumable Fuels",
-      52.09
-     ],
-     [
-      "M&M",
-      5.3,
-      3465.0,
-      1906.01,
-      "Automobile and Auto Components",
-      59.1
-     ],
-     [
-      "BHARTIARTL",
-      1.78,
-      2109.0,
-      1881.91,
-      "Telecommunication",
-      68.82
-     ],
-     [
-      "AXISBANK",
-      1.96,
-      1336.4,
-      1644.33,
-      "Financial Services",
-      62.5
-     ],
-     [
-      "BSE",
-      2.34,
-      3906.0,
-      1522.6,
-      "Financial Services",
-      40.08
-     ],
-     [
-      "MARUTI",
-      1.99,
-      13185.0,
-      1264.29,
-      "Automobile and Auto Components",
-      67.56
-     ],
-     [
-      "INDIGO",
-      4.33,
-      5665.0,
-      1260.95,
-      "Services",
-      49.08
-     ],
-     [
-      "LT",
-      0.65,
-      4212.0,
-      1198.89,
-      "Construction",
-      66.6
-     ],
-     [
-      "KOTAKBANK",
-      1.71,
-      487.7,
-      1138.16,
-      "Financial Services",
-      62.61
-     ],
-     [
-      "INFY",
-      0.08,
-      1155.0,
-      1056.4,
-      "Information Technology",
-      52.55
-     ],
-     [
-      "ETERNAL",
-      -0.65,
-      361.1,
-      1032.93,
-      "Consumer Services",
-      53.12
-     ],
-     [
-      "BAJFINANCE",
-      1.31,
-      1078.8,
-      995.92,
-      "Financial Services",
-      59.95
-     ],
-     [
-      "TCS",
-      -0.13,
-      2472.1,
-      993.23,
-      "Information Technology",
-      58.11
-     ],
-     [
-      "HINDALCO",
-      0.24,
-      962.3,
-      942.1,
-      "Metals & Mining",
-      58.74
-     ],
-     [
-      "TITAN",
-      -0.7,
-      4970.0,
-      856.73,
-      "Consumer Durables",
-      67.54
-     ],
-     [
-      "SHRIRAMFIN",
-      0.43,
-      969.15,
-      686.65,
-      "Financial Services",
-      65.05
-     ],
-     [
-      "ITC",
-      2.22,
-      285.0,
-      666.04,
-      "Fast Moving Consumer Goods",
-      56.17
-     ],
-     [
-      "TATASTEEL",
-      2.4,
-      189.28,
-      636.7,
-      "Metals & Mining",
-      41.8
-     ],
-     [
-      "ADANIPORTS",
-      -1.84,
-      1907.0,
-      634.43,
-      "Services",
-      62.5
-     ],
-     [
-      "ONGC",
-      0.56,
-      234.8,
-      619.24,
-      "Oil Gas & Consumable Fuels",
-      72.1
-     ],
-     [
-      "BEL",
-      1.13,
-      399.0,
-      569.39,
-      "Capital Goods",
-      55.55
-     ],
-     [
-      "EICHERMOT",
-      -0.48,
-      7592.0,
-      533.67,
-      "Automobile and Auto Components",
-      53.89
-     ],
-     [
-      "NTPC",
-      -0.53,
-      327.0,
-      528.37,
-      "Power",
-      62.59
-     ],
-     [
-      "HCLTECH",
-      -0.85,
-      1395.0,
-      507.83,
-      "Information Technology",
-      55.55
-     ],
-     [
-      "TRENT",
-      3.32,
-      3222.7,
-      502.04,
-      "Consumer Services",
-      51.99
-     ],
-     [
-      "BAJAJ-AUTO",
-      0.56,
-      11040.0,
-      495.4,
-      "Automobile and Auto Components",
-      64.72
-     ],
-     [
-      "SBILIFE",
-      1.09,
-      1767.0,
-      477.78,
-      "Financial Services",
-      56.61
-     ],
-     [
-      "COALINDIA",
-      1.2,
-      406.3,
-      435.6,
-      "Oil Gas & Consumable Fuels",
-      62.24
-     ],
-     [
-      "SUNPHARMA",
-      -0.12,
-      1902.3,
-      429.8,
-      "Healthcare",
-      63.93
-     ],
-     [
-      "JIOFIN",
-      0.26,
-      230.6,
-      423.6,
-      "Financial Services",
-      51.92
-     ],
-     [
-      "TECHM",
-      -0.91,
-      1788.5,
-      417.91,
-      "Information Technology",
-      58.87
-     ],
-     [
-      "ADANIENT",
-      0.3,
-      2714.5,
-      395.25,
-      "Metals & Mining",
-      32.41
-     ],
-     [
-      "APOLLOHOSP",
-      0.64,
-      8604.0,
-      364.11,
-      "Healthcare",
-      59.96
-     ],
-     [
-      "POWERGRID",
-      2.25,
-      263.75,
-      356.97,
-      "Power",
-      60.41
-     ],
-     [
-      "HINDUNILVR",
-      1.61,
-      2022.4,
-      343.11,
-      "Fast Moving Consumer Goods",
-      61.39
-     ],
-     [
-      "ULTRACEMCO",
-      0.71,
-      12362.0,
-      340.66,
-      "Construction Materials",
-      58.13
-     ],
-     [
-      "ASIANPAINT",
-      1.63,
-      2550.3,
-      321.69,
-      "Consumer Durables",
-      57.94
-     ],
-     [
-      "JSWSTEEL",
-      0.47,
-      1353.3,
-      279.46,
-      "Metals & Mining",
-      56.75
-     ],
-     [
-      "GRASIM",
-      -0.41,
-      3156.7,
-      264.84,
-      "Construction Materials",
-      52.4
-     ],
-     [
-      "CIPLA",
-      1.15,
-      1419.9,
-      243.5,
-      "Healthcare",
-      63.88
-     ],
-     [
-      "TMPV",
-      1.44,
-      299.25,
-      238.84,
-      "Automobile and Auto Components",
-      50.36
-     ],
-     [
-      "DRREDDY",
-      -0.58,
-      1377.0,
-      232.3,
-      "Healthcare",
-      59.25
-     ],
-     [
-      "NESTLEIND",
-      -0.76,
-      1288.0,
-      227.12,
-      "Fast Moving Consumer Goods",
-      58.53
-     ],
-     [
-      "TATACONSUM",
-      0.84,
-      1093.0,
-      165.36,
-      "Fast Moving Consumer Goods",
-      60.05
-     ],
-     [
-      "MAXHEALTH",
-      1.45,
-      928.3,
-      163.09,
-      "Healthcare",
-      55.53
-     ],
-     [
-      "HDFCLIFE",
-      1.44,
-      573.55,
-      121.25,
-      "Financial Services",
-      40.59
-     ],
-     [
-      "BAJAJFINSV",
-      0.44,
-      1845.0,
-      91.77,
-      "Financial Services",
-      55.97
-     ]
-    ],
-    "adv": 37,
-    "dec": 13,
-    "n": 50
-   },
-   "BankNifty": {
-    "up": [
-     [
-      "BANKBARODA",
-      5.77,
-      275.0
-     ],
-     [
-      "FEDERALBNK",
-      5.09,
-      361.6
-     ],
-     [
-      "PNB",
-      4.77,
-      138.48
-     ],
-     [
-      "CANBK",
-      3.28,
-      132.3
-     ],
-     [
-      "IDFCFIRSTB",
-      3.03,
-      80.23
-     ]
-    ],
-    "down": [
-     [
-      "ICICIBANK",
-      -1.1,
-      1571.6
-     ]
-    ],
-    "all": [
-     [
-      "ICICIBANK",
-      -1.1,
-      1571.6,
-      4638.8,
-      "Financial Services",
-      70.14
-     ],
-     [
-      "HDFCBANK",
-      1.06,
-      806.6,
-      4574.26,
-      "Financial Services",
-      65.5
-     ],
-     [
-      "SBIN",
-      1.84,
-      1061.2,
-      2648.64,
-      "Financial Services",
-      56.88
-     ],
-     [
-      "AXISBANK",
-      1.96,
-      1336.4,
-      1644.33,
-      "Financial Services",
-      62.5
-     ],
-     [
-      "BANKBARODA",
-      5.77,
-      275.0,
-      1280.84,
-      "Financial Services",
-      48.23
-     ],
-     [
-      "KOTAKBANK",
-      1.71,
-      487.7,
-      1138.16,
-      "Financial Services",
-      62.61
-     ],
-     [
-      "PNB",
-      4.77,
-      138.48,
-      1125.28,
-      "Financial Services",
-      44.76
-     ],
-     [
-      "CANBK",
-      3.28,
-      132.3,
-      1012.3,
-      "Financial Services",
-      45.0
-     ],
-     [
-      "INDUSINDBK",
-      0.56,
-      900.0,
-      712.32,
-      "Financial Services",
-      60.17
-     ],
-     [
-      "UNIONBANK",
-      2.63,
-      202.19,
-      661.78,
-      "Financial Services",
-      47.94
-     ],
-     [
-      "FEDERALBNK",
-      5.09,
-      361.6,
-      516.11,
-      "Financial Services",
-      49.03
-     ],
-     [
-      "YESBANK",
-      1.23,
-      17.24,
-      354.87,
-      "Financial Services",
-      37.83
-     ],
-     [
-      "AUBANK",
-      2.38,
-      951.15,
-      347.68,
-      "Financial Services",
-      60.54
-     ],
-     [
-      "IDFCFIRSTB",
-      3.03,
-      80.23,
-      284.19,
-      "Financial Services",
-      53.38
-     ]
-    ],
-    "adv": 13,
-    "dec": 1,
-    "n": 14
-   },
-   "Sensex": {
-    "up": [
-     [
-      "M&M",
-      5.3,
-      3465.0
-     ],
-     [
-      "INDIGO",
-      4.33,
-      5665.0
-     ],
-     [
-      "TRENT",
-      3.32,
-      3222.7
-     ],
-     [
-      "TATASTEEL",
-      2.4,
-      189.28
-     ],
-     [
-      "POWERGRID",
-      2.25,
-      263.75
-     ]
-    ],
-    "down": [
-     [
-      "ADANIPORTS",
-      -1.84,
-      1907.0
-     ],
-     [
-      "ICICIBANK",
-      -1.1,
-      1571.6
-     ],
-     [
-      "TECHM",
-      -0.91,
-      1788.5
-     ],
-     [
-      "HCLTECH",
-      -0.85,
-      1395.0
-     ],
-     [
-      "TITAN",
-      -0.7,
-      4970.0
-     ]
-    ],
-    "all": [
-     [
-      "ICICIBANK",
-      -1.1,
-      1571.6,
-      4638.8,
-      "Financial Services",
-      70.14
-     ],
-     [
-      "HDFCBANK",
-      1.06,
-      806.6,
-      4574.26,
-      "Financial Services",
-      65.5
-     ],
-     [
-      "SBIN",
-      1.84,
-      1061.2,
-      2648.64,
-      "Financial Services",
-      56.88
-     ],
-     [
-      "RELIANCE",
-      0.83,
-      1335.4,
-      2347.97,
-      "Oil Gas & Consumable Fuels",
-      52.09
-     ],
-     [
-      "M&M",
-      5.3,
-      3465.0,
-      1906.01,
-      "Automobile and Auto Components",
-      59.1
-     ],
-     [
-      "BHARTIARTL",
-      1.78,
-      2109.0,
-      1881.91,
-      "Telecommunication",
-      68.82
-     ],
-     [
-      "AXISBANK",
-      1.96,
-      1336.4,
-      1644.33,
-      "Financial Services",
-      62.5
-     ],
-     [
-      "MARUTI",
-      1.99,
-      13185.0,
-      1264.29,
-      "Automobile and Auto Components",
-      67.56
-     ],
-     [
-      "INDIGO",
-      4.33,
-      5665.0,
-      1260.95,
-      "Services",
-      49.08
-     ],
-     [
-      "LT",
-      0.65,
-      4212.0,
-      1198.89,
-      "Construction",
-      66.6
-     ],
-     [
-      "KOTAKBANK",
-      1.71,
-      487.7,
-      1138.16,
-      "Financial Services",
-      62.61
-     ],
-     [
-      "INFY",
-      0.08,
-      1155.0,
-      1056.4,
-      "Information Technology",
-      52.55
-     ],
-     [
-      "ETERNAL",
-      -0.65,
-      361.1,
-      1032.93,
-      "Consumer Services",
-      53.12
-     ],
-     [
-      "BAJFINANCE",
-      1.31,
-      1078.8,
-      995.92,
-      "Financial Services",
-      59.95
-     ],
-     [
-      "TCS",
-      -0.13,
-      2472.1,
-      993.23,
-      "Information Technology",
-      58.11
-     ],
-     [
-      "TITAN",
-      -0.7,
-      4970.0,
-      856.73,
-      "Consumer Durables",
-      67.54
-     ],
-     [
-      "ITC",
-      2.22,
-      285.0,
-      666.04,
-      "Fast Moving Consumer Goods",
-      56.17
-     ],
-     [
-      "TATASTEEL",
-      2.4,
-      189.28,
-      636.7,
-      "Metals & Mining",
-      41.8
-     ],
-     [
-      "ADANIPORTS",
-      -1.84,
-      1907.0,
-      634.43,
-      "Services",
-      62.5
-     ],
-     [
-      "BEL",
-      1.13,
-      399.0,
-      569.39,
-      "Capital Goods",
-      55.55
-     ],
-     [
-      "NTPC",
-      -0.53,
-      327.0,
-      528.37,
-      "Power",
-      62.59
-     ],
-     [
-      "HCLTECH",
-      -0.85,
-      1395.0,
-      507.83,
-      "Information Technology",
-      55.55
-     ],
-     [
-      "TRENT",
-      3.32,
-      3222.7,
-      502.04,
-      "Consumer Services",
-      51.99
-     ],
-     [
-      "SUNPHARMA",
-      -0.12,
-      1902.3,
-      429.8,
-      "Healthcare",
-      63.93
-     ],
-     [
-      "TECHM",
-      -0.91,
-      1788.5,
-      417.91,
-      "Information Technology",
-      58.87
-     ],
-     [
-      "POWERGRID",
-      2.25,
-      263.75,
-      356.97,
-      "Power",
-      60.41
-     ],
-     [
-      "HINDUNILVR",
-      1.61,
-      2022.4,
-      343.11,
-      "Fast Moving Consumer Goods",
-      61.39
-     ],
-     [
-      "ULTRACEMCO",
-      0.71,
-      12362.0,
-      340.66,
-      "Construction Materials",
-      58.13
-     ],
-     [
-      "ASIANPAINT",
-      1.63,
-      2550.3,
-      321.69,
-      "Consumer Durables",
-      57.94
-     ],
-     [
-      "BAJAJFINSV",
-      0.44,
-      1845.0,
-      91.77,
-      "Financial Services",
-      55.97
-     ]
-    ],
-    "adv": 21,
-    "dec": 9,
-    "n": 30
-   }
-  },
-  "Cash": {
-   "diiBuy": 19704.39,
-   "diiSell": 28138.92,
-   "diiNet": -8434.53,
-   "fiiBuy": 30087.21,
-   "fiiSell": 17523.88,
-   "fiiNet": 12563.33
-  },
-  "Read": {
-   "mood": 91.1,
-   "pos": 0.79,
-   "px": 0.867,
-   "flow": null,
-   "flowPct": null,
-   "cashDays": 7,
-   "fiiCash": 12563.33,
-   "diiCash": -8434.53,
-   "fiiCash5": 48499.8,
-   "diiCash5": -32720.61,
-   "ranked": true,
-   "baseline": 250,
-   "fiiLongPct": 0.998,
-   "clientLongPct": 0.014,
-   "fiiOptPct": 0.63,
-   "pxDayPct": 0.87,
-   "fiiLong": 0.3096,
-   "clientLong": 0.6208,
-   "fiiOpt": -0.1995,
-   "fiiNetChg": 20328,
-   "oiChg": -0.0285,
-   "pxDay": 0.0084,
-   "px5": 0.054,
-   "pxAvg": 0.0434,
-   "move": "short-covering"
-  }
- },
  "2026-11-12": {
   "Client": {
    "futIdxLong": 172115,
@@ -32597,10 +31552,1050 @@
    "move": "short-buildup"
   }
  },
+ "2026-12-28": {
+  "Client": {
+   "futIdxLong": 186956,
+   "futIdxShort": 66572,
+   "callLong": 4157545,
+   "callShort": 4050282,
+   "putLong": 3621504,
+   "putShort": 3976571
+  },
+  "DII": {
+   "futIdxLong": 41666,
+   "futIdxShort": 27557,
+   "callLong": 8999,
+   "callShort": 3978,
+   "putLong": 54169,
+   "putShort": 2029
+  },
+  "FII": {
+   "futIdxLong": 52097,
+   "futIdxShort": 168100,
+   "callLong": 734802,
+   "callShort": 908317,
+   "putLong": 988027,
+   "putShort": 753159
+  },
+  "Pro": {
+   "futIdxLong": 42290,
+   "futIdxShort": 60780,
+   "callLong": 1237266,
+   "callShort": 1176035,
+   "putLong": 1187493,
+   "putShort": 1119433
+  },
+  "Nifty": {
+   "open": 25280.8,
+   "high": 25390.65,
+   "low": 25163.55,
+   "close": 25390.65
+  },
+  "BankNifty": {
+   "open": 62871.75,
+   "high": 63404.55,
+   "low": 62438.3,
+   "close": 63391.75
+  },
+  "VIX": {
+   "close": 12.95
+  },
+  "Sensex": {
+   "open": 82198.13,
+   "high": 82570.64,
+   "low": 81864.4,
+   "close": 82479.22
+  },
+  "FIIIdx": {
+   "BankNifty": {
+    "fut": {
+     "buy": 8785,
+     "buyCr": 1668.74,
+     "sell": 9806,
+     "sellCr": 1861.32,
+     "oi": 47299,
+     "oiCr": 9022.78
+    },
+    "opt": {
+     "buy": 1052983,
+     "buyCr": 199606.75,
+     "sell": 1086338,
+     "sellCr": 205975.98,
+     "oi": 641249,
+     "oiCr": 121949.69
+    }
+   },
+   "Nifty": {
+    "fut": {
+     "buy": 22424,
+     "buyCr": 3698.91,
+     "sell": 25675,
+     "sellCr": 4248.71,
+     "oi": 150319,
+     "oiCr": 24861.43
+    },
+    "opt": {
+     "buy": 11784882,
+     "buyCr": 1943000.61,
+     "sell": 11863891,
+     "sellCr": 1956955.03,
+     "oi": 2682219,
+     "oiCr": 442671.31
+    }
+   }
+  },
+  "Movers": {
+   "Nifty": {
+    "up": [
+     [
+      "MAXHEALTH",
+      2.3,
+      1120.4
+     ],
+     [
+      "DRREDDY",
+      2.18,
+      1358.5
+     ],
+     [
+      "ADANIPORTS",
+      2.14,
+      1835.8
+     ],
+     [
+      "TECHM",
+      1.52,
+      904.2
+     ],
+     [
+      "BAJFINANCE",
+      1.37,
+      1089.7
+     ]
+    ],
+    "down": [
+     [
+      "TATACONSUM",
+      -1.33,
+      1124.8
+     ],
+     [
+      "SHRIRAMFIN",
+      -1.18,
+      862.0
+     ],
+     [
+      "ADANIENT",
+      -1.02,
+      2263.5
+     ],
+     [
+      "BSE",
+      -0.67,
+      4222.5
+     ],
+     [
+      "MARUTI",
+      -0.61,
+      13150.0
+     ]
+    ],
+    "all": [
+     [
+      "HDFCBANK",
+      -0.26,
+      857.55,
+      1301.91,
+      "Financial Services",
+      47.7
+     ],
+     [
+      "ITC",
+      0.24,
+      297.2,
+      900.25,
+      "Fast Moving Consumer Goods",
+      76.21
+     ],
+     [
+      "RELIANCE",
+      0.13,
+      1230.4,
+      898.16,
+      "Oil Gas & Consumable Fuels",
+      51.41
+     ],
+     [
+      "ICICIBANK",
+      0.98,
+      1646.0,
+      896.19,
+      "Financial Services",
+      51.24
+     ],
+     [
+      "BSE",
+      -0.67,
+      4222.5,
+      885.53,
+      "Financial Services",
+      36.12
+     ],
+     [
+      "DRREDDY",
+      2.18,
+      1358.5,
+      845.85,
+      "Healthcare",
+      48.64
+     ],
+     [
+      "ETERNAL",
+      1.23,
+      412.15,
+      715.03,
+      "Consumer Services",
+      52.67
+     ],
+     [
+      "SBIN",
+      0.9,
+      1101.8,
+      666.94,
+      "Financial Services",
+      50.82
+     ],
+     [
+      "BHARTIARTL",
+      0.33,
+      1946.4,
+      646.81,
+      "Telecommunication",
+      62.36
+     ],
+     [
+      "LT",
+      0.0,
+      4220.0,
+      601.83,
+      "Construction",
+      59.32
+     ],
+     [
+      "ADANIPORTS",
+      2.14,
+      1835.8,
+      492.54,
+      "Services",
+      47.43
+     ],
+     [
+      "INFY",
+      0.9,
+      1093.3,
+      424.13,
+      "Information Technology",
+      34.39
+     ],
+     [
+      "AXISBANK",
+      0.05,
+      1394.0,
+      417.2,
+      "Financial Services",
+      53.86
+     ],
+     [
+      "M&M",
+      0.29,
+      3452.0,
+      415.6,
+      "Automobile and Auto Components",
+      51.63
+     ],
+     [
+      "KOTAKBANK",
+      1.32,
+      516.75,
+      370.61,
+      "Financial Services",
+      58.31
+     ],
+     [
+      "SHRIRAMFIN",
+      -1.18,
+      862.0,
+      360.39,
+      "Financial Services",
+      61.88
+     ],
+     [
+      "TECHM",
+      1.52,
+      904.2,
+      352.54,
+      "Information Technology",
+      48.04
+     ],
+     [
+      "SUNPHARMA",
+      0.87,
+      2149.0,
+      344.19,
+      "Healthcare",
+      50.61
+     ],
+     [
+      "MARUTI",
+      -0.61,
+      13150.0,
+      308.58,
+      "Automobile and Auto Components",
+      55.81
+     ],
+     [
+      "TCS",
+      0.71,
+      2492.4,
+      308.28,
+      "Information Technology",
+      34.53
+     ],
+     [
+      "ADANIENT",
+      -1.02,
+      2263.5,
+      290.77,
+      "Metals & Mining",
+      34.29
+     ],
+     [
+      "HINDALCO",
+      -0.17,
+      918.0,
+      276.79,
+      "Metals & Mining",
+      57.29
+     ],
+     [
+      "BAJFINANCE",
+      1.37,
+      1089.7,
+      265.78,
+      "Financial Services",
+      43.87
+     ],
+     [
+      "HINDUNILVR",
+      1.13,
+      2149.0,
+      219.09,
+      "Fast Moving Consumer Goods",
+      58.54
+     ],
+     [
+      "BAJAJ-AUTO",
+      -0.43,
+      10340.0,
+      217.33,
+      "Automobile and Auto Components",
+      61.0
+     ],
+     [
+      "TRENT",
+      0.0,
+      3211.0,
+      210.99,
+      "Consumer Services",
+      56.69
+     ],
+     [
+      "JIOFIN",
+      0.34,
+      203.8,
+      210.09,
+      "Financial Services",
+      45.88
+     ],
+     [
+      "COALINDIA",
+      0.46,
+      384.75,
+      208.17,
+      "Oil Gas & Consumable Fuels",
+      59.12
+     ],
+     [
+      "EICHERMOT",
+      1.25,
+      8439.5,
+      205.54,
+      "Automobile and Auto Components",
+      44.72
+     ],
+     [
+      "BEL",
+      0.34,
+      413.8,
+      205.45,
+      "Capital Goods",
+      51.17
+     ],
+     [
+      "INDIGO",
+      -0.13,
+      5293.0,
+      200.04,
+      "Services",
+      43.31
+     ],
+     [
+      "TITAN",
+      0.33,
+      4791.9,
+      182.18,
+      "Consumer Durables",
+      53.06
+     ],
+     [
+      "NTPC",
+      0.89,
+      319.0,
+      172.61,
+      "Power",
+      50.22
+     ],
+     [
+      "GRASIM",
+      0.11,
+      3126.9,
+      172.48,
+      "Construction Materials",
+      58.9
+     ],
+     [
+      "TATASTEEL",
+      0.09,
+      158.56,
+      170.49,
+      "Metals & Mining",
+      44.76
+     ],
+     [
+      "HCLTECH",
+      1.15,
+      1410.0,
+      158.57,
+      "Information Technology",
+      42.19
+     ],
+     [
+      "TMPV",
+      -0.06,
+      249.6,
+      157.69,
+      "Automobile and Auto Components",
+      33.01
+     ],
+     [
+      "ULTRACEMCO",
+      0.22,
+      11823.0,
+      150.99,
+      "Construction Materials",
+      51.25
+     ],
+     [
+      "ONGC",
+      0.21,
+      217.0,
+      145.58,
+      "Oil Gas & Consumable Fuels",
+      47.57
+     ],
+     [
+      "CIPLA",
+      0.15,
+      1538.9,
+      143.2,
+      "Healthcare",
+      47.35
+     ],
+     [
+      "APOLLOHOSP",
+      0.27,
+      9483.5,
+      140.78,
+      "Healthcare",
+      44.4
+     ],
+     [
+      "MAXHEALTH",
+      2.3,
+      1120.4,
+      137.1,
+      "Healthcare",
+      45.43
+     ],
+     [
+      "POWERGRID",
+      0.71,
+      269.7,
+      113.01,
+      "Power",
+      52.13
+     ],
+     [
+      "BAJAJFINSV",
+      0.07,
+      1825.0,
+      98.41,
+      "Financial Services",
+      56.2
+     ],
+     [
+      "JSWSTEEL",
+      0.04,
+      1309.9,
+      86.32,
+      "Metals & Mining",
+      47.07
+     ],
+     [
+      "TATACONSUM",
+      -1.33,
+      1124.8,
+      85.82,
+      "Fast Moving Consumer Goods",
+      45.03
+     ],
+     [
+      "HDFCLIFE",
+      1.16,
+      589.9,
+      83.13,
+      "Financial Services",
+      47.8
+     ],
+     [
+      "NESTLEIND",
+      0.93,
+      1293.4,
+      82.45,
+      "Fast Moving Consumer Goods",
+      55.17
+     ],
+     [
+      "ASIANPAINT",
+      0.32,
+      2477.9,
+      66.58,
+      "Consumer Durables",
+      41.49
+     ],
+     [
+      "SBILIFE",
+      -0.29,
+      1734.5,
+      63.84,
+      "Financial Services",
+      42.17
+     ]
+    ],
+    "adv": 37,
+    "dec": 11,
+    "n": 50
+   },
+   "BankNifty": {
+    "up": [
+     [
+      "YESBANK",
+      7.67,
+      21.2
+     ],
+     [
+      "PNB",
+      1.34,
+      144.4
+     ],
+     [
+      "KOTAKBANK",
+      1.32,
+      516.75
+     ],
+     [
+      "IDFCFIRSTB",
+      1.05,
+      80.97
+     ],
+     [
+      "ICICIBANK",
+      0.98,
+      1646.0
+     ]
+    ],
+    "down": [
+     [
+      "INDUSINDBK",
+      -0.51,
+      1010.0
+     ],
+     [
+      "HDFCBANK",
+      -0.26,
+      857.55
+     ]
+    ],
+    "all": [
+     [
+      "YESBANK",
+      7.67,
+      21.2,
+      1853.43,
+      "Financial Services",
+      20.75
+     ],
+     [
+      "HDFCBANK",
+      -0.26,
+      857.55,
+      1301.91,
+      "Financial Services",
+      47.7
+     ],
+     [
+      "ICICIBANK",
+      0.98,
+      1646.0,
+      896.19,
+      "Financial Services",
+      51.24
+     ],
+     [
+      "SBIN",
+      0.9,
+      1101.8,
+      666.94,
+      "Financial Services",
+      50.82
+     ],
+     [
+      "AXISBANK",
+      0.05,
+      1394.0,
+      417.2,
+      "Financial Services",
+      53.86
+     ],
+     [
+      "CANBK",
+      0.26,
+      124.06,
+      389.77,
+      "Financial Services",
+      52.75
+     ],
+     [
+      "KOTAKBANK",
+      1.32,
+      516.75,
+      370.61,
+      "Financial Services",
+      58.31
+     ],
+     [
+      "INDUSINDBK",
+      -0.51,
+      1010.0,
+      227.39,
+      "Financial Services",
+      43.04
+     ],
+     [
+      "PNB",
+      1.34,
+      144.4,
+      225.09,
+      "Financial Services",
+      39.0
+     ],
+     [
+      "IDFCFIRSTB",
+      1.05,
+      80.97,
+      147.53,
+      "Financial Services",
+      53.35
+     ],
+     [
+      "UNIONBANK",
+      0.23,
+      196.9,
+      144.7,
+      "Financial Services",
+      37.17
+     ],
+     [
+      "BANKBARODA",
+      0.17,
+      295.0,
+      135.0,
+      "Financial Services",
+      45.74
+     ],
+     [
+      "FEDERALBNK",
+      0.26,
+      342.0,
+      97.71,
+      "Financial Services",
+      55.85
+     ],
+     [
+      "AUBANK",
+      0.89,
+      960.5,
+      92.88,
+      "Financial Services",
+      57.5
+     ]
+    ],
+    "adv": 12,
+    "dec": 2,
+    "n": 14
+   },
+   "Sensex": {
+    "up": [
+     [
+      "ADANIPORTS",
+      2.14,
+      1835.8
+     ],
+     [
+      "TECHM",
+      1.52,
+      904.2
+     ],
+     [
+      "BAJFINANCE",
+      1.37,
+      1089.7
+     ],
+     [
+      "KOTAKBANK",
+      1.32,
+      516.75
+     ],
+     [
+      "ETERNAL",
+      1.23,
+      412.15
+     ]
+    ],
+    "down": [
+     [
+      "MARUTI",
+      -0.61,
+      13150.0
+     ],
+     [
+      "HDFCBANK",
+      -0.26,
+      857.55
+     ],
+     [
+      "INDIGO",
+      -0.13,
+      5293.0
+     ]
+    ],
+    "all": [
+     [
+      "HDFCBANK",
+      -0.26,
+      857.55,
+      1301.91,
+      "Financial Services",
+      47.7
+     ],
+     [
+      "ITC",
+      0.24,
+      297.2,
+      900.25,
+      "Fast Moving Consumer Goods",
+      76.21
+     ],
+     [
+      "RELIANCE",
+      0.13,
+      1230.4,
+      898.16,
+      "Oil Gas & Consumable Fuels",
+      51.41
+     ],
+     [
+      "ICICIBANK",
+      0.98,
+      1646.0,
+      896.19,
+      "Financial Services",
+      51.24
+     ],
+     [
+      "ETERNAL",
+      1.23,
+      412.15,
+      715.03,
+      "Consumer Services",
+      52.67
+     ],
+     [
+      "SBIN",
+      0.9,
+      1101.8,
+      666.94,
+      "Financial Services",
+      50.82
+     ],
+     [
+      "BHARTIARTL",
+      0.33,
+      1946.4,
+      646.81,
+      "Telecommunication",
+      62.36
+     ],
+     [
+      "LT",
+      0.0,
+      4220.0,
+      601.83,
+      "Construction",
+      59.32
+     ],
+     [
+      "ADANIPORTS",
+      2.14,
+      1835.8,
+      492.54,
+      "Services",
+      47.43
+     ],
+     [
+      "INFY",
+      0.9,
+      1093.3,
+      424.13,
+      "Information Technology",
+      34.39
+     ],
+     [
+      "AXISBANK",
+      0.05,
+      1394.0,
+      417.2,
+      "Financial Services",
+      53.86
+     ],
+     [
+      "M&M",
+      0.29,
+      3452.0,
+      415.6,
+      "Automobile and Auto Components",
+      51.63
+     ],
+     [
+      "KOTAKBANK",
+      1.32,
+      516.75,
+      370.61,
+      "Financial Services",
+      58.31
+     ],
+     [
+      "TECHM",
+      1.52,
+      904.2,
+      352.54,
+      "Information Technology",
+      48.04
+     ],
+     [
+      "SUNPHARMA",
+      0.87,
+      2149.0,
+      344.19,
+      "Healthcare",
+      50.61
+     ],
+     [
+      "MARUTI",
+      -0.61,
+      13150.0,
+      308.58,
+      "Automobile and Auto Components",
+      55.81
+     ],
+     [
+      "TCS",
+      0.71,
+      2492.4,
+      308.28,
+      "Information Technology",
+      34.53
+     ],
+     [
+      "BAJFINANCE",
+      1.37,
+      1089.7,
+      265.78,
+      "Financial Services",
+      43.87
+     ],
+     [
+      "HINDUNILVR",
+      1.13,
+      2149.0,
+      219.09,
+      "Fast Moving Consumer Goods",
+      58.54
+     ],
+     [
+      "TRENT",
+      0.0,
+      3211.0,
+      210.99,
+      "Consumer Services",
+      56.69
+     ],
+     [
+      "BEL",
+      0.34,
+      413.8,
+      205.45,
+      "Capital Goods",
+      51.17
+     ],
+     [
+      "INDIGO",
+      -0.13,
+      5293.0,
+      200.04,
+      "Services",
+      43.31
+     ],
+     [
+      "TITAN",
+      0.33,
+      4791.9,
+      182.18,
+      "Consumer Durables",
+      53.06
+     ],
+     [
+      "NTPC",
+      0.89,
+      319.0,
+      172.61,
+      "Power",
+      50.22
+     ],
+     [
+      "TATASTEEL",
+      0.09,
+      158.56,
+      170.49,
+      "Metals & Mining",
+      44.76
+     ],
+     [
+      "HCLTECH",
+      1.15,
+      1410.0,
+      158.57,
+      "Information Technology",
+      42.19
+     ],
+     [
+      "ULTRACEMCO",
+      0.22,
+      11823.0,
+      150.99,
+      "Construction Materials",
+      51.25
+     ],
+     [
+      "POWERGRID",
+      0.71,
+      269.7,
+      113.01,
+      "Power",
+      52.13
+     ],
+     [
+      "BAJAJFINSV",
+      0.07,
+      1825.0,
+      98.41,
+      "Financial Services",
+      56.2
+     ],
+     [
+      "ASIANPAINT",
+      0.32,
+      2477.9,
+      66.58,
+      "Consumer Durables",
+      41.49
+     ]
+    ],
+    "adv": 25,
+    "dec": 3,
+    "n": 30
+   }
+  },
+  "Cash": {
+   "diiBuy": 10670.94,
+   "diiSell": 11112.79,
+   "diiNet": -441.85,
+   "fiiBuy": 7639.89,
+   "fiiSell": 6341.95,
+   "fiiNet": 1297.94
+  },
+  "Read": {
+   "mood": 61.4,
+   "pos": 0.449,
+   "px": -0.105,
+   "flow": null,
+   "flowPct": null,
+   "cashDays": 37,
+   "fiiCash": 1297.94,
+   "diiCash": -441.85,
+   "fiiCash5": -12506.86,
+   "diiCash5": 12915.93,
+   "ranked": true,
+   "baseline": 250,
+   "fiiLongPct": 0.882,
+   "clientLongPct": 0.458,
+   "fiiOptPct": 0.862,
+   "pxDayPct": 0.714,
+   "fiiLong": 0.2366,
+   "clientLong": 0.7374,
+   "fiiOpt": -0.1207,
+   "fiiNetChg": -4746,
+   "oiChg": 0.0309,
+   "pxDay": 0.0044,
+   "px5": -0.0131,
+   "pxAvg": -0.0086,
+   "move": "long-buildup"
+  }
+ },
  "_meta": {
-  "historySessions": 336,
+  "historySessions": 337,
   "historyFrom": "2025-08-14",
-  "cashSessions": 36,
+  "cashSessions": 37,
   "cashFrom": "2026-11-03"
  }
 }
